@@ -1,0 +1,11 @@
+product_id,product_name,category,cost_price,current_stock,reorder_level
+P101,Wireless Earbuds,electronics,22.0,120,30
+P102,Smart Watch,Electronics ,45.0,18,25
+P103,Laptop Stand,ELEC,14.5,85,20
+P104,Yoga Mat,Fitness,9.0,150,40
+P105,Protein Shaker, fitness ,4.5,12,35
+P106,Resistance Bands,FITNESS,6.0,95,25
+P107,Ceramic Mug,Home & Kitchen,3.5,200,50
+P108,French Press,home & kitchen ,15.0,10,20
+P109,Desk Lamp,Home & Kitchen,12.0,60,15
+P110,Water Bottle,Fitness,7.0,45,25
